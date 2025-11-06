@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# RAG
+data/vector_db/
+chroma_metadata/
+*.db
+
+# n8n
+.n8n/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
